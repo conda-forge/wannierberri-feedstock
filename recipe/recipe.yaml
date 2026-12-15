@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: wannierberri
-  version: '26.11'
+  version: "26.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 1ffd6ed2b0aadf77ddaddf4986acc056d2f0e710693e83ec42d37e8d43596d56
+  sha256: 5161a12ac0509c2f959756cb06dfa0a8773fe547ba4f0f76c25c7444c51de293
 
 build:
   number: 0
